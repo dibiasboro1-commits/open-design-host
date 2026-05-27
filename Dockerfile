@@ -10,4 +10,6 @@ RUN pnpm --filter @open-design/daemon rebuild better-sqlite3 --pending
 
 EXPOSE 7860
 
-CMD pnpm tools-dev run web --host 0.0.0.0 --port ${PORT}
+ENV HOST=0.0.0.0
+ENV PORT=10000
+CMD ["pnpm", "tools-dev", "run", "web"]
